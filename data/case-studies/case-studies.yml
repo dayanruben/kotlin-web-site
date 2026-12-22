@@ -210,6 +210,23 @@ items:
       path: /images/case-studies/radio-france-card-preview.png
     linkText: Company website
   #------------------------------------------------------------------------
+  - id: trivago
+    type: multiplatform
+    description: >-
+      “We had two native apps and built every feature twice. With Kotlin Multiplatform and Compose Multiplatform,
+      we merged them into one codebase in under three months, sharing 98% of our code, including UI.”
+    signature:
+      name: Petar Ljubic
+      position: Mobile Software Engineering Lead, trivago
+    logo:
+      - /images/case-studies/trivago-logo.svg
+    platforms:
+      - android
+      - ios
+      - compose-multiplatform
+    isExternal: true
+    link: https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp
+  #------------------------------------------------------------------------
   - id: workday
     type: multiplatform
     description: >-
@@ -381,6 +398,31 @@ items:
     media:
       type: image
       path: /images/case-studies/markaz-card-preview.png
+  #------------------------------------------------------------------------
+  - id: pocket-bard
+    type: multiplatform
+    description: >-
+      "Kotlin Multiplatform and Compose Multiplatform let our small team ship Pocket Bard on Android, iOS, macOS,
+      Windows, and Linux from a single codebase, with around 80% of our app code shared, UI included. When we need
+      to go native, KMP doesn't get in the way: we bridged the native audio engine at the heart of our app to every
+      platform, and still plug into native system features like lock screen media controls, AirPlay, and Wear OS.
+      That combination has let us move fast without compromising on quality or performance."
+    logo:
+      - /images/case-studies/pocket-bard-logo.svg
+    signature:
+      name: Jason Kovalski
+      position: CTO, Pocket Bard
+    platforms:
+      - android
+      - ios
+      - desktop
+      - compose-multiplatform
+    link: https://www.pocketbard.app
+    linkText: Company website
+    isExternal: true
+    media:
+      type: image
+      path: /images/case-studies/pocket-bard-card-preview.png
   #------------------------------------------------------------------------
   - id: philips
     type: multiplatform
